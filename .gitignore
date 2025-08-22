@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Ignore env files
+.env
+__pycache__/
+*.pyc
